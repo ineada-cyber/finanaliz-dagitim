@@ -1,0 +1,17 @@
+FinAnaliz – KULLANIM KOŞULLARI (ücretsiz deneme sürümü)
+==========================================================
+© 2000–2026 Ali Ünsal (Ünsal Bilişim). Tüm hakları saklıdır.
+
+1. Bu program, kişisel ve ticari olmayan kullanım için ÜCRETSİZ olarak indirilip kullanılabilir.
+2. Program ve belgeleri izinsiz kopyalanamaz, değiştirilemez, satılamaz, kiralanamaz, başka bir ad altında
+   dağıtılamaz; tersine mühendislikle çözümlenemez. Bağlantı (link) vererek paylaşmak serbesttir.
+3. YATIRIM TAVSİYESİ DEĞİLDİR. Hesaplar geçmiş verilere dayanır ve bilgi amaçlıdır. Programın sonuçlarına
+   dayanarak verilen kararlardan kullanıcı sorumludur.
+4. Program "OLDUĞU GİBİ" sunulur; hatasız çalışacağı veya belirli bir amaca uygun olduğu garanti edilmez.
+   Hak sahibi, kullanımdan doğabilecek doğrudan veya dolaylı zararlardan sorumlu tutulamaz.
+5. Kişisel veriler: program verilerinizi yalnız kendi bilgisayarınızda saklar. Kur/enflasyon verileri
+   kamuya açık kaynaklardan (TCMB/EVDS vb.) indirilir. AI YORUM kullanılırsa ekrandaki sonuç, kullanıcının
+   kendi anahtarıyla seçtiği yapay zekâ hizmetine gönderilir.
+6. Kullanılan üçüncü taraf hizmetlerin (EVDS, yapay zekâ sağlayıcıları) kendi kullanım koşulları geçerlidir.
+
+Sistem Analisti ve Hak Sahibi: Ali Ünsal – Programlama: Claude (Anthropic), Claude Code ile
